@@ -1,0 +1,35 @@
+{
+  "accuracy": 0.8303571428571429,
+  "macro_f1": 0.7464176387854721,
+  "weighted_f1": 0.8386979000460945,
+  "cohen_kappa": 0.6102881328341201,
+  "Low_precision": 0.55,
+  "Low_recall": 0.7857142857142857,
+  "Low_f1": 0.6470588235294118,
+  "Low_support": 14,
+  "Moderate_precision": 0.9422222222222222,
+  "Moderate_recall": 0.8313725490196079,
+  "Moderate_f1": 0.8833333333333333,
+  "Moderate_support": 255,
+  "High_precision": 0.6153846153846154,
+  "High_recall": 0.835820895522388,
+  "High_f1": 0.7088607594936709,
+  "High_support": 67,
+  "confusion_matrix": [
+    [
+      11,
+      3,
+      0
+    ],
+    [
+      8,
+      212,
+      35
+    ],
+    [
+      1,
+      10,
+      56
+    ]
+  ]
+}
